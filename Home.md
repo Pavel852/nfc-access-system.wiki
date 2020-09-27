@@ -14,7 +14,7 @@ _Pin     Arduino_ \
 4       D5\
 5       D6\
 6       D7\
-7       D8\
+7       D8
  
 
 **Board RFID-RC522**
@@ -27,11 +27,11 @@ MISO    D12\
 IRQ     \
 GND     GND\
 RST     D9\
-3.3V    3V3\
+3.3V    3V3
 
 **OLED**\
 _Pin     Arduino_\
 GND     GND\
 VDD     5V\
 SCK     A5\
-SDA     A4\qqq
+SDA     A4
